@@ -1,0 +1,21 @@
+# Environnements Python
+local_envs/
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Fichiers générés
+*.npy
+
+# Secrets
+.env
+.env.*
+
+# Fichiers temporaires
+*.log

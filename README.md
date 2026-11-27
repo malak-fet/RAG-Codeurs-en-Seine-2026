@@ -151,10 +151,6 @@ streamlit run interface.py
 
 L'interface s'ouvrira automatiquement dans votre navigateur sur http://localhost:8501.
 
-```bash
-python main2.py
-```
-
 ## 9. Exemple d'utilisation
 
 **Question utilisateur :**

@@ -18,7 +18,7 @@ Les principaux objectifs sont :
 - Transformer les segments en représentations vectorielles (*embeddings*).
 - Retrouver les informations les plus pertinentes à partir d'une question utilisateur.
 - Générer des réponses en langage naturel à l'aide d'un LLM.
-- Fournir les URLs des sources utilisées pour garantir la traçabilité des réponses.
+- Fournir les URLs des sources utilisées pour garantir la traçabilité des réponses(sous forme d'interface)
 
 ## 3. Architecture et fonctionnement
 

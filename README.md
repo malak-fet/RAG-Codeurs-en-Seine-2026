@@ -59,7 +59,7 @@ Le système retourne ensuite une réponse en langage naturel accompagnée de sa 
 | Élément | Résultat |
 |---|---:|
 | Pages web collectées | 37 |
-| Segments de texte générés | 118 |
+| Segments de texte générés | 94 |
 | Taille des chunks | 800 caractères |
 | Dimensions des embeddings | 768 |
 | Extraits récupérés par recherche | 4 |
